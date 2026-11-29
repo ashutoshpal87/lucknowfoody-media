@@ -1,0 +1,80 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+#st{position:absolute;inset:0;font-family:Poppins,'Tiro Devanagari Hindi',sans-serif;color:#FFF4E0;font-variant-numeric:lining-nums}
+.topfade{position:absolute;left:0;right:0;top:0;height:760px;background:linear-gradient(180deg,rgba(12,8,20,.78),rgba(12,8,20,.35) 60%,rgba(12,8,20,0))}
+.botfade{position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(0deg,rgba(12,8,20,.8),rgba(12,8,20,.35) 55%,rgba(12,8,20,0))}
+.leak{position:absolute;inset:-20%;background:radial-gradient(40% 30% at 20% 20%,rgba(255,170,80,.22),rgba(255,170,80,0) 70%),radial-gradient(35% 25% at 85% 75%,rgba(255,120,60,.14),rgba(255,120,60,0) 70%)}
+.top{position:absolute;left:80px;right:80px;top:190px;text-align:center}
+.kick{font-size:38px;letter-spacing:0;color:#F6C35A;font-weight:500;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.h{font-family:'Rozha One','Playfair Display',serif;font-size:104px;line-height:1.12;margin-top:16px;text-shadow:0 6px 30px rgba(0,0,0,.65)}
+.g{color:#F6C35A}
+#sub{position:absolute;left:70px;right:70px;top:1270px;text-align:center}
+#sub span{display:inline-block;font-family:'Tiro Devanagari Hindi',serif;font-size:62px;line-height:1.3;color:#fff;padding:8px 26px;border-radius:18px;background:rgba(10,6,18,.55);text-shadow:0 3px 14px rgba(0,0,0,.6)}
+#sub b{color:#F6C35A;font-weight:400}
+.card{position:absolute;left:150px;width:780px;height:430px;top:640px;border-radius:26px;overflow:hidden;background:radial-gradient(120% 100% at 50% 40%,rgba(247,233,200,.94),rgba(222,190,135,.94));box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.card svg{position:absolute;inset:0;width:100%;height:100%}
+.lbl{font-family:'Rozha One',serif;font-size:34px;fill:#5A3415}
+.mark{display:inline-flex;align-items:center;gap:16px;font-size:28px;letter-spacing:7px;font-weight:500;color:#FFC98A}.mark img{width:60px;height:60px;border-radius:50%;border:2px solid #FFC98A}
+#end{position:absolute;left:0;right:0;top:1020px;text-align:center}
+#end .box{display:inline-flex;flex-direction:column;align-items:center;gap:16px;padding:26px 42px;border-radius:30px;background:rgba(14,9,26,.72)}
+#wm{position:absolute;right:70px;top:80px;opacity:.85}
+#wm img{width:64px;height:64px;border-radius:50%;border:2px solid #FFC98A}
+</style></head><body><div id="st">
+<div class="leak" id="leak"></div>
+<div class="topfade" id="tf"></div><div class="botfade"></div>
+<div id="wm"><img src="avatar.jpg"></div>
+<div class="top" id="top"><div class="kick" id="kick"></div><div class="h" id="ttl"></div></div>
+<div class="card" id="route" style="opacity:0"><svg viewBox="0 0 780 430">
+ <path id="rp" d="M110 170 C230 100 330 100 400 160 S560 280 660 300" fill="none" stroke="#B5651D" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/>
+ <path id="rm" d="M110 170 C230 100 330 100 400 160 S560 280 660 300" fill="none" stroke="#EBD6A8" stroke-width="14"/>
+ <circle cx="110" cy="170" r="13" fill="#8A2E1B"/><text class="lbl" x="60" y="230">ईरान</text>
+ <circle cx="400" cy="160" r="13" fill="#8A2E1B"/><text class="lbl" x="320" y="225">मध्य एशिया</text>
+ <circle cx="660" cy="300" r="13" fill="#8A2E1B"/><text class="lbl" x="600" y="365">हिंदुस्तान</text>
+ <g id="cam" fill="#5A3415"><path d="M-40 0 C-42-17 -33-25 -25-23 C-20-38 -8-38 -5-25 C0-33 10-35 15-25 L22-40 C25-47 33-47 37-42 L40-37 L33-35 L28-25 C25-15 20-7 18 0 L18 25 L13 25 L12 3 L-25 3 L-27 25 L-32 25 L-33 3Z"/></g>
+</svg></div>
+<div class="card" id="ship" style="opacity:0"><svg viewBox="0 0 780 430">
+ <g fill="none" stroke="#5E8FA8" stroke-width="4" opacity=".5"><path d="M40 330 q30-12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/><path d="M40 370 q30-12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>
+ <path d="M90 300 C260 90 520 90 690 300" fill="none" stroke="#B5651D" stroke-width="6" stroke-dasharray="2 16" stroke-linecap="round"/>
+ <circle cx="90" cy="300" r="12" fill="#8A2E1B"/><circle cx="690" cy="300" r="12" fill="#8A2E1B"/>
+ <text class="lbl" x="20" y="410">दक्षिण अमेरिका</text><text class="lbl" x="600" y="410">भारत</text>
+ <g id="boat"><path d="M-50 0 H50 L33 24 H-33Z" fill="#6B3A17"/><path d="M0 0 V-76" stroke="#4A2810" stroke-width="5"/><path d="M4-72 Q42-50 4-16Z" fill="#FFF4E0" stroke="#7A4A22" stroke-width="3"/><path d="M-4-66 Q-36-48 -4-22Z" fill="#FFF4E0" stroke="#7A4A22" stroke-width="3"/></g>
+ <g id="pot"><ellipse rx="36" ry="28" fill="#B98348" stroke="#6B4320" stroke-width="4"/><circle cx="-11" cy="-6" r="3" fill="#6B4320"/><circle cx="10" cy="5" r="3" fill="#6B4320"/></g>
+ <text x="390" y="60" text-anchor="middle" style="font-family:Poppins;font-size:26px;fill:#7A4A22">16वीं–17वीं सदी</text>
+</svg></div>
+<div id="sub"><span id="subt"></span></div>
+<div id="end" style="opacity:0"><div class="box">
+ <div style="font-family:'Tiro Devanagari Hindi';font-style:italic;font-size:58px">हरी चटनी या मीठी सोंठ?</div>
+ <div style="font-size:30px;color:#F3E6D8">ऐसी और दास्तानों के लिए Follow करो</div>
+ <div class="mark"><img src="avatar.jpg">LUCKNOW FOODY</div></div></div>
+</div>
+<script>
+const E=x=>x<0?0:x>1?1:(x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2); const R=(t,a,b)=>E((t-a)/(b-a)); const C=x=>Math.max(0,Math.min(1,x));
+const $=i=>document.getElementById(i);
+let TL=window.TL||{segments:[],total:30};
+const rl=$('rm').getTotalLength();$('rm').style.strokeDasharray=rl;
+let lastSeg=-1;
+function render(t){
+ const S=TL.segments; let k=S.findIndex(s=>t>=s.t0&&t<s.t1); if(k<0)k=t<S[0].t0?0:S.length-1; const s=S[k];
+ if(k!==lastSeg){$('kick').textContent=s.kicker||'';$('ttl').innerHTML=s.title||'';lastSeg=k;}
+ const hasTop=(s.kicker||s.title)&&!s.endcard; const q=R(t,s.t0+.05,s.t0+.5)*(1-R(t,s.t1-.35,s.t1));
+ $('top').style.opacity=hasTop?q:0;$('top').style.transform=`translateY(${(1-R(t,s.t0+.05,s.t0+.5))*36}px)`;
+ $('tf').style.opacity=hasTop?.6+.4*q:.5;
+ // inserts
+ const ri=s.insert==='route'?q:0; $('route').style.opacity=ri; $('route').style.transform=`translateY(${(1-ri)*50}px)`;
+ if(s.insert==='route'){const p=E(C((t-s.t0-.3)/(s.t1-s.t0-.8)));$('rm').style.strokeDashoffset=-rl*p;const pt=$('rm').getPointAtLength(rl*p);$('cam').setAttribute('transform',`translate(${pt.x} ${pt.y-32-Math.abs(Math.sin(t*9))*5})`);}
+ const si=s.insert==='ship'?R(t,s.t0+1.2,s.t0+1.7)*(1-R(t,s.t1-.35,s.t1)):0; $('ship').style.opacity=si; $('ship').style.transform=`translateY(${(1-si)*50}px)`;
+ if(s.insert==='ship'){const p=E(C((t-s.t0-1.4)/(s.t1-s.t0-2)));const x=90+600*p,y=300-4*210*p*(1-p);$('boat').setAttribute('transform',`translate(${x} ${y-14+Math.sin(t*6)*3}) rotate(${(p-.5)*-28})`);$('pot').setAttribute('transform',`translate(${x} ${y-120-Math.abs(Math.sin(t*5))*12}) rotate(${t*50})`);}
+ // subtitles
+ let sub=null;(s.subs||[]).forEach(u=>{if(t>=u.t0&&t<u.t1)sub=u;});
+ if(s.endcard)sub=null; $('subt').innerHTML=sub?sub.text:''; $('sub').style.opacity=sub?R(t,sub.t0,sub.t0+.12):0;
+ $('sub').style.top=(s.insert?1180:1270)+'px';
+ // end card
+ const eo=s.endcard?R(t,s.t0+.4,s.t0+.9):0;$('end').style.opacity=eo;$('end').style.transform=`translateY(${(1-eo)*40}px)`;
+ $('wm').style.opacity=s.endcard?0:.85;
+ // light leak drift
+ $('leak').style.transform=`translate(${Math.sin(t*.35)*60}px,${Math.cos(t*.27)*40}px)`;$('leak').style.opacity=.7+.3*Math.sin(t*.8);
+}
+window.setTL=x=>{TL=x;lastSeg=-1;};window.render=render;
+</script></body></html>
