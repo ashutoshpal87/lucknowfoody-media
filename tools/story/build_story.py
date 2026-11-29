@@ -83,11 +83,11 @@ if has_voice:
          f"[2:a]aresample=48000,volume=0.55[mu];[mu][vk]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
          f"[vo][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     sh(f"ffmpeg -nostdin -y -loglevel error -i '{os.path.join(W,'base.mp4')}' -framerate {FPS} -i '{ov}/%04d.png' -i '{mus}' {vin} "
-       f"-filter_complex \"[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];{afc}\" -map '[v]' -map '[a]' -c:v libx264 -crf 18 -preset medium "
+       f"-filter_complex \"[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];{afc}\" -map '[v]' -map '[a]' -c:v libx264 -crf 20 -maxrate 9M -bufsize 18M -preset medium "
        f"-c:a aac -b:a 192k -ar 48000 -t {TOTAL:.3f} -movflags +faststart '{final}'")
 else:
     sh(f"ffmpeg -nostdin -y -loglevel error -i '{os.path.join(W,'base.mp4')}' -framerate {FPS} -i '{ov}/%04d.png' -i '{mus}' "
-       f"-filter_complex \"[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];[2:a]loudnorm=I=-16:TP=-1.5[a]\" -map '[v]' -map '[a]' -c:v libx264 -crf 18 -preset medium "
+       f"-filter_complex \"[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];[2:a]loudnorm=I=-16:TP=-1.5[a]\" -map '[v]' -map '[a]' -c:v libx264 -crf 20 -maxrate 9M -bufsize 18M -preset medium "
        f"-c:a aac -b:a 192k -t {TOTAL:.3f} -movflags +faststart '{final}'")
 sh(f"ffmpeg -nostdin -y -loglevel error -ss 0.4 -i '{final}' -frames:v 1 '{os.path.join(D,'cover.jpg')}'")
 print(json.dumps({'total':round(TOTAL,2),'voice':has_voice,'segments':[(round(s['t0'],2),round(s['dur'],2)) for s in segs]}))
