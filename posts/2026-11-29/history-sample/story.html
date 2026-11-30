@@ -1,0 +1,222 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#140F33}
+#st{position:absolute;inset:0;font-family:Poppins,'Tiro Devanagari Hindi',sans-serif;color:#FFF4E0;font-variant-numeric:lining-nums}
+.bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 38%,#33265E 0%,#1E1745 55%,#120D2C 100%)}
+.jali{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g fill='none' stroke='%23F2B84B' stroke-width='2'><path d='M60 6 L114 60 L60 114 L6 60Z'/><circle cx='60' cy='60' r='22'/><path d='M60 38 Q72 60 60 82 Q48 60 60 38Z'/></g></svg>")}
+.frame{position:absolute;inset:34px;border:3px solid rgba(242,184,75,.55);border-radius:26px}
+.frame:after{content:'';position:absolute;inset:12px;border:1px solid rgba(242,184,75,.3);border-radius:18px}
+.sc{position:absolute;inset:0;opacity:0}
+.top{position:absolute;left:90px;right:90px;top:170px;text-align:center}
+.kick{font-size:36px;letter-spacing:6px;color:#F2B84B;font-weight:500}
+.h{font-family:'Rozha One','Playfair Display',serif;line-height:1.12;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.it{font-family:'Tiro Devanagari Hindi','Playfair Display',serif;font-style:italic}
+.gold{color:#F6C35A}
+.card{position:absolute;left:80px;top:640px;width:920px;height:640px;border-radius:28px;overflow:hidden;
+ background:radial-gradient(120% 100% at 50% 40%,#F7E9C8 0%,#EBD3A2 70%,#C99E62 100%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 60px rgba(120,70,20,.35)}
+.card svg{position:absolute;inset:0;width:100%;height:100%}
+.ink{fill:none;stroke:#5A3415;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.lbl{font-family:'Rozha One',serif;font-size:40px;fill:#5A3415}
+.sub{font-size:28px;fill:#7A4A22;font-family:Poppins,'Tiro Devanagari Hindi'}
+#nar{position:absolute;left:30px;top:1290px;width:400px;height:600px}
+#bub{position:absolute;left:420px;top:1340px;width:560px;min-height:200px;padding:30px 34px;border-radius:30px;background:#FFF4E0;color:#2A1A40;
+ font-family:'Tiro Devanagari Hindi',serif;font-size:42px;line-height:1.38;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+#bub:before{content:'';position:absolute;left:-26px;top:70px;border:16px solid transparent;border-right:26px solid #FFF4E0;border-left:0}
+#bub .who{font-family:Poppins;font-size:24px;letter-spacing:4px;color:#B5651D;margin-bottom:6px;font-weight:600}
+.ph{position:absolute;inset:0;overflow:hidden}
+.ph img.b{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform-origin:50% 60%;filter:saturate(1.18) contrast(1.06) brightness(1.05) sepia(.06)}
+.glow{position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(70% 45% at 50% 62%,rgba(255,190,90,.6),rgba(255,150,40,0) 70%)}
+.sweep{position:absolute;top:-20%;bottom:-20%;width:520px;mix-blend-mode:screen;background:linear-gradient(100deg,rgba(255,220,150,0),rgba(255,220,150,.22) 50%,rgba(255,220,150,0));transform:rotate(12deg)}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 60%,rgba(0,0,0,0) 55%,rgba(20,8,2,.55) 100%)}
+.mark{display:inline-flex;align-items:center;gap:18px;font-size:30px;letter-spacing:8px;font-weight:500;color:#FFC98A}.mark img{width:64px;height:64px;border-radius:50%;border:2px solid #FFC98A}
+.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+</style></head><body><div id="st">
+<svg width="0" height="0" style="position:absolute"><defs>
+ <linearGradient id="gS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9CF74"/><stop offset=".55" stop-color="#E09A35"/><stop offset="1" stop-color="#A9601C"/></linearGradient>
+ <radialGradient id="gl"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#FFE7B0" stop-opacity=".8"/><stop offset="1" stop-color="#FFC060" stop-opacity="0"/></radialGradient>
+ <symbol id="star" viewBox="-50 -50 100 100"><circle r="20" fill="url(#gl)"/><path d="M0-48 L5-5 L48 0 L5 5 L0 48 L-5 5 L-48 0 L-5-5Z" fill="#FFF6DD"/></symbol>
+ <symbol id="samosa" viewBox="-110 -110 220 200"><path d="M0-100 C20-60 70 20 100 70 C40 88 -40 88 -100 70 C-70 20 -20-60 0-100Z" fill="url(#gS)" stroke="#8A4A14" stroke-width="5"/>
+  <path d="M-100 70 C-40 88 40 88 100 70" fill="none" stroke="#7A3E10" stroke-width="7" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <path d="M-30-40 C-15-20 -10 0 -20 30" fill="none" stroke="#FFE3A0" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  <g fill="#8A4A14" opacity=".55"><circle cx="20" cy="10" r="4"/><circle cx="45" cy="40" r="3"/><circle cx="-5" cy="45" r="3.5"/><circle cx="-45" cy="55" r="3"/></g></symbol>
+ <filter id="sf" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="90"/><feGaussianBlur stdDeviation="18"/></filter>
+</defs></svg>
+
+<div class="bg"></div><div class="jali"></div>
+<svg id="sky" viewBox="0 0 1080 1920" style="position:absolute;inset:0"></svg>
+<div class="frame"></div>
+
+<!-- S1 hook -->
+<div class="sc" id="S1"><div class="top" id="T1"><div class="kick">दास्तान-ए-ज़ायका</div>
+ <div class="h" style="font-size:112px;margin-top:26px">आपका समोसा<br><span class="gold">असल में ईरानी है!</span></div></div>
+ <svg viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g id="bigS"><use href="#samosa" x="-230" y="-210" width="460" height="420"/></g><g id="g1"></g></svg>
+</div>
+
+<!-- S2 Persia -->
+<div class="sc" id="S2"><div class="top" id="T2"><div class="kick">ईरान · 11वीं सदी</div>
+ <div class="h" style="font-size:100px;margin-top:20px">नाम था <span class="gold">‘सनबोसग’</span></div>
+ <div class="it" style="font-size:44px;margin-top:14px;color:#F3DDB8">इतिहासकार बैहक़ी (995–1077) ने इसका ज़िक्र किया</div></div>
+ <div class="card"><svg viewBox="0 0 920 640">
+  <g class="ink" id="sky2" opacity=".9">
+   <path d="M140 520 V330 h40 V520"/><path d="M150 330 l10-60 l10 60"/><circle cx="160" cy="262" r="8"/>
+   <path d="M740 520 V330 h40 V520"/><path d="M750 330 l10-60 l10 60"/><circle cx="760" cy="262" r="8"/>
+   <path d="M260 520 V360 h400 V520"/><path d="M380 520 V430 Q460 300 540 430 V520"/>
+   <path d="M330 360 Q330 210 460 170 Q590 210 590 360"/><path d="M460 170 V128"/><circle cx="460" cy="120" r="9"/>
+   <path d="M290 400 h60 M570 400 h60 M290 440 h60 M570 440 h60"/>
+   <path d="M90 520 H830"/>
+  </g>
+  <g id="quill"><path d="M0 0 C30-60 80-110 130-130 C110-80 60-30 0 0Z" fill="#7A4A22"/><path d="M0 0 L-14 18" stroke="#3A2010" stroke-width="5"/></g>
+  <path id="wline" class="ink" d="M560 590 q20-14 40 0 t40 0 t40 0 t40 0 t40 0" style="stroke-width:4"/>
+  <g transform="translate(200 588)"><ellipse rx="110" ry="18" fill="#B98850" opacity=".6"/><use href="#samosa" x="-55" y="-92" width="110" height="100"/></g>
+ </svg></div>
+</div>
+
+<!-- S3 caravan map -->
+<div class="sc" id="S3"><div class="top" id="T3"><div class="kick">सिल्क रूट के रास्ते</div>
+ <div class="h" style="font-size:100px;margin-top:20px">कारवाँ के साथ<br><span class="gold">हिंदुस्तान पहुँचा</span></div></div>
+ <div class="card"><svg viewBox="0 0 920 640">
+  <g class="ink" opacity=".45" style="stroke-width:4"><path d="M330 150 l40-60 l30 40 l35-70 l40 75 l30-35 l45 60"/><path d="M520 210 l30-45 l30 35 l30-50 l40 60"/>
+   <path d="M600 300 C640 380 660 460 720 560"/><path d="M150 380 C200 420 260 430 300 470"/></g>
+  <path id="route" d="M150 260 C260 200 360 190 450 250 S620 360 700 440" fill="none" stroke="#B5651D" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/>
+  <path id="routeMask" d="M150 260 C260 200 360 190 450 250 S620 360 700 440" fill="none" stroke="#F1DDB0" stroke-width="14"/>
+  <g><circle cx="150" cy="260" r="14" fill="#8A2E1B"/><text class="lbl" x="95" y="325">ईरान</text>
+   <circle id="d2" cx="450" cy="250" r="14" fill="#8A2E1B"/><text id="l2" class="lbl" x="370" y="315">मध्य एशिया</text>
+   <circle id="d3" cx="700" cy="440" r="14" fill="#8A2E1B"/><text id="l3" class="lbl" x="650" y="505">दिल्ली</text></g>
+  <g id="camel" fill="#5A3415"><path d="M-48 0 C-50-20 -40-30 -30-28 C-24-46 -10-46 -6-30 C0-40 12-42 18-30 L26-48 C30-56 40-56 44-50 L48-44 L40-42 L34-30 C30-18 24-8 22 0 L22 30 L16 30 L14 4 L-30 4 L-32 30 L-38 30 L-40 4Z"/></g>
+  <text class="sub" x="460" y="610" text-anchor="middle">व्यापार के रास्ते, मध्य एशिया होकर</text>
+ </svg></div>
+</div>
+
+<!-- S4 court -->
+<div class="sc" id="S4"><div class="top" id="T4"><div class="kick">दिल्ली सल्तनत · 14वीं सदी</div>
+ <div class="h" style="font-size:96px;margin-top:20px">तुग़लक़ के दरबार का<br><span class="gold">शाही समोसा</span></div></div>
+ <div class="card"><svg viewBox="0 0 920 640">
+  <g class="ink" style="stroke-width:6"><path d="M180 600 V300 Q180 230 230 200 Q260 140 320 130 Q360 70 460 50 Q560 70 600 130 Q660 140 690 200 Q740 230 740 300 V600"/>
+   <path d="M230 600 V320 Q240 260 290 240 Q330 190 400 170 Q430 130 460 120 Q490 130 520 170 Q590 190 630 240 Q680 260 690 320 V600" opacity=".5"/></g>
+  <g id="crown" transform="translate(460 230)"><path d="M-60 20 L-70-30 L-35 0 L0-45 L35 0 L70-30 L60 20Z" fill="#E0A23A" stroke="#7A4A14" stroke-width="4"/><circle cx="0" cy="-48" r="8" fill="#B3261E"/></g>
+  <g transform="translate(460 500)"><ellipse rx="200" ry="40" fill="#C9A15E" stroke="#7A4A14" stroke-width="4"/><ellipse rx="170" ry="28" fill="#E5C27E"/>
+   <use href="#samosa" x="-130" y="-110" width="130" height="118"/><use href="#samosa" x="0" y="-110" width="130" height="118"/>
+   <g id="nuts"><ellipse cx="-150" cy="0" rx="14" ry="8" fill="#C79A63"/><ellipse cx="150" cy="-4" rx="14" ry="8" fill="#C79A63"/><ellipse cx="120" cy="10" rx="12" ry="7" fill="#8DA63C"/><ellipse cx="-115" cy="12" rx="12" ry="7" fill="#8DA63C"/><ellipse cx="-170" cy="-12" rx="12" ry="7" fill="#8DA63C"/></g></g>
+  <text class="sub" x="460" y="618" text-anchor="middle" style="font-size:24px">बादाम · पिस्ता · मसाले, ऐसा लिखा इब्न बतूता ने</text>
+ </svg></div>
+</div>
+
+<!-- S5 potato twist -->
+<div class="sc" id="S5"><div class="top" id="T5"><div class="kick">पर एक Twist है…</div>
+ <div class="h" style="font-size:104px;margin-top:20px">आलू तो <span class="gold">था ही नहीं!</span></div>
+ <div class="it" style="font-size:44px;margin-top:14px;color:#F3DDB8">आलू दक्षिण अमेरिका से, पुर्तगालियों के ज़रिए आया</div></div>
+ <div class="card"><svg viewBox="0 0 920 640">
+  <g fill="none" stroke="#5E8FA8" stroke-width="5" stroke-linecap="round" opacity=".55" id="waves"></g>
+  <path d="M110 420 C300 180 620 180 810 420" fill="none" stroke="#B5651D" stroke-width="6" stroke-dasharray="2 16" stroke-linecap="round"/>
+  <text class="lbl" x="40" y="500">दक्षिण अमेरिका</text><text class="lbl" x="720" y="500">गोवा, भारत</text>
+  <circle cx="110" cy="420" r="13" fill="#8A2E1B"/><circle cx="810" cy="420" r="13" fill="#8A2E1B"/>
+  <g id="ship"><path d="M-60 0 H60 L40 28 H-40Z" fill="#6B3A17"/><path d="M0 0 V-90" stroke="#4A2810" stroke-width="5"/><path d="M4-86 Q50-60 4-20Z" fill="#FFF4E0" stroke="#7A4A22" stroke-width="3"/><path d="M-4-80 Q-44-58 -4-26Z" fill="#FFF4E0" stroke="#7A4A22" stroke-width="3"/><path d="M0-90 l22 8 l-22 8" fill="#B3261E"/></g>
+  <g id="potato"><ellipse rx="44" ry="34" fill="#B98348" stroke="#6B4320" stroke-width="4"/><g fill="#6B4320"><circle cx="-14" cy="-8" r="3.5"/><circle cx="12" cy="6" r="3"/><circle cx="20" cy="-14" r="3"/></g></g>
+  <text class="sub" x="460" y="600" text-anchor="middle">16वीं–17वीं सदी</text>
+ </svg></div>
+</div>
+
+<!-- S6 today: photo -->
+<div class="sc" id="S6"><div class="ph"><img class="b" id="i6" src="samosa.jpg">
+ <div class="glow"></div>
+ <svg viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g filter="url(#sf)" fill="#fff"><ellipse id="w1" cx="420" cy="1250" rx="80" ry="260"/><ellipse id="w2" cx="620" cy="1230" rx="70" ry="300"/></g><g id="g6"></g></svg>
+ <div class="sweep" id="sw6"></div><div class="vig"></div>
+ <div style="position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(180deg,rgba(20,14,40,.92),rgba(20,14,40,.6) 58%,rgba(20,14,40,0))"></div></div>
+ <div class="top" id="T6" style="top:200px"><div class="kick">हज़ार साल का सफ़र</div>
+  <div class="h" style="font-size:104px;margin-top:20px">और आज लखनऊ की<br><span class="gold">हर शाम का साथी</span></div></div>
+ <div class="top" id="T7" style="top:1080px"><div style="display:inline-flex;flex-direction:column;align-items:center;gap:18px;padding:26px 40px;border-radius:30px;background:rgba(20,14,40,.72)">
+  <div class="it" style="font-size:54px;color:#FFF4E0">हरी चटनी या मीठी सोंठ?</div>
+  <div style="font-size:32px;color:#F3E6D8">ऐसी और दास्तानों के लिए Follow करो</div><div class="mark"><img src="avatar.jpg">LUCKNOW FOODY</div></div></div>
+</div>
+
+<!-- narrator -->
+<svg id="nar" viewBox="0 0 400 600">
+ <ellipse cx="200" cy="590" rx="150" ry="16" fill="#000" opacity=".35"/>
+ <g id="body">
+  <path d="M70 600 C70 470 110 400 200 390 C290 400 330 470 330 600Z" fill="#F4EDE0"/>
+  <path d="M200 392 C170 450 160 520 165 600" fill="none" stroke="#D9A441" stroke-width="7"/>
+  <path d="M120 600 C120 520 140 450 170 410" fill="none" stroke="#D9A441" stroke-width="3" opacity=".7"/>
+  <path d="M85 520 C150 540 250 540 315 520" fill="none" stroke="#B5651D" stroke-width="16" opacity=".85"/>
+  <g id="armL"><path d="M95 450 C60 500 70 540 120 548" fill="none" stroke="#F4EDE0" stroke-width="44" stroke-linecap="round"/>
+   <g transform="translate(140 540) rotate(-15)"><rect x="-14" y="-40" width="28" height="80" rx="8" fill="#E9D3A0" stroke="#8A5A2A" stroke-width="3"/><rect x="-18" y="-46" width="36" height="12" rx="5" fill="#8A5A2A"/><rect x="-18" y="34" width="36" height="12" rx="5" fill="#8A5A2A"/></g>
+   <circle cx="125" cy="548" r="17" fill="#C98B5E"/></g>
+  <g id="armR"><path d="M300 450 C340 420 352 380 340 340" fill="none" stroke="#F4EDE0" stroke-width="44" stroke-linecap="round"/>
+   <g transform="translate(338 322)"><ellipse rx="19" ry="22" fill="#C98B5E"/><path d="M-6-18 V-44" stroke="#C98B5E" stroke-width="11" stroke-linecap="round"/></g></g>
+ </g>
+ <g id="head">
+  <rect x="180" y="330" width="40" height="70" fill="#B97B50"/>
+  <ellipse cx="200" cy="270" rx="82" ry="96" fill="#C98B5E"/>
+  <ellipse cx="118" cy="275" rx="14" ry="22" fill="#B97B50"/><ellipse cx="282" cy="275" rx="14" ry="22" fill="#B97B50"/>
+  <path d="M122 280 C125 380 170 410 200 410 C230 410 275 380 278 280 C262 330 240 340 200 340 C160 340 138 330 122 280Z" fill="#ECE6DA"/>
+  <ellipse id="mouth" cx="200" cy="318" rx="16" ry="4" fill="#5A2A1A"/>
+  <path d="M150 304 C175 290 195 300 200 304 C205 300 225 290 250 304 C238 318 215 312 200 308 C185 312 162 318 150 304Z" fill="#E6DFD2"/>
+  <path d="M196 250 C190 275 188 288 200 292 C210 290 208 282 204 276" fill="none" stroke="#9C6440" stroke-width="5" stroke-linecap="round"/>
+  <g id="eyes"><ellipse cx="165" cy="245" rx="15" ry="12" fill="#fff"/><ellipse cx="235" cy="245" rx="15" ry="12" fill="#fff"/>
+   <circle cx="168" cy="246" r="7.5" fill="#2A1A10"/><circle cx="238" cy="246" r="7.5" fill="#2A1A10"/>
+   <circle cx="171" cy="243" r="2.5" fill="#fff"/><circle cx="241" cy="243" r="2.5" fill="#fff"/></g>
+  <g id="lids" fill="#C98B5E"><rect id="lidL" x="148" y="231" width="34" height="0"/><rect id="lidR" x="218" y="231" width="34" height="0"/></g>
+  <path id="browL" d="M145 222 C158 212 175 212 186 220" fill="none" stroke="#E2DACB" stroke-width="9" stroke-linecap="round"/>
+  <path id="browR" d="M214 220 C225 212 242 212 255 222" fill="none" stroke="#E2DACB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M112 215 C112 140 150 110 200 110 C250 110 288 140 288 215 C250 196 150 196 112 215Z" fill="#FBF7EE" stroke="#D9A441" stroke-width="4"/>
+  <path d="M120 200 C160 186 240 186 280 200" fill="none" stroke="#D9A441" stroke-width="6"/>
+  <path d="M200 112 V196" stroke="#E7DCC4" stroke-width="3"/>
+  <g fill="#D9A441"><circle cx="160" cy="160" r="5"/><circle cx="240" cy="160" r="5"/><circle cx="200" cy="140" r="5"/></g>
+ </g>
+</svg>
+<div id="bub"><div class="who">दास्तानगो</div><div id="btxt"></div></div>
+<div class="grain"></div></div>
+<script>
+const E=x=>x<0?0:x>1?1:(x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2); const R=(t,a,b)=>E((t-a)/(b-a)); const C=x=>Math.max(0,Math.min(1,x));
+const NS='http://www.w3.org/2000/svg'; const $=i=>document.getElementById(i);
+function stars(g,pts){return pts.map(([x,y,s,o])=>{const u=document.createElementNS(NS,'use');u.setAttribute('href','#star');g.appendChild(u);return {u,x,y,s,o};});}
+function tw(L,t,m=1){L.forEach(p=>{const k=Math.max(0,Math.sin((t*1.6+p.o)*Math.PI));const s=p.s*(.35+.65*k);p.u.setAttribute('x',p.x-s/2);p.u.setAttribute('y',p.y-s/2);p.u.setAttribute('width',s);p.u.setAttribute('height',s);p.u.setAttribute('opacity',(k*.9*m).toFixed(2));});}
+// sky stars (background)
+const SK=stars($('sky'),Array.from({length:26},(_,i)=>[60+((i*397)%960),80+((i*263)%560)+(i%3)*400*(i%2),18+(i%4)*8,i*.37]).filter(p=>p[1]<640||p[1]>1250));
+const G1=stars($('g1'),[[320,820,70,0],[760,900,60,.6],[700,1180,50,1.2],[380,1160,55,.3]]);
+const G6=stars($('g6'),[[300,1250,60,.2],[700,1150,65,1.0],[520,1450,55,.6],[820,1380,50,1.5],[220,1520,55,1.9]]);
+// waves
+(function(){const g=$('waves');for(let r=0;r<4;r++){const p=document.createElementNS(NS,'path');let d='';for(let x=60;x<=860;x+=40)d+=(x==60?'M':'Q')+(x==60?`${x} ${430+r*40}`:`${x-20} ${420+r*40} ${x} ${430+r*40}`)+' ';p.setAttribute('d',d);g.appendChild(p);}})();
+const routeLen=$('routeMask').getTotalLength();$('routeMask').style.strokeDasharray=routeLen;
+const LINES=[[0.4,3.4,'आज की दास्तान… समोसे की!'],[3.9,9.3,'हज़ार साल पहले ईरान में इसे ‘सनबोसग’ कहते थे।'],
+ [9.9,13.9,'व्यापारियों के कारवाँ इसे हिंदुस्तान तक ले आए।'],[14.4,18.4,'इब्न बतूता ने तुग़लक़ के दरबार में मेवे वाला समोसा चखा।'],
+ [18.9,23.3,'और आलू? वो तो 16वीं-17वीं सदी में आया!']];
+const SCN=[['S1',0,3.5],['S2',3.5,9.5],['S3',9.5,14],['S4',14,18.5],['S5',18.5,23.5],['S6',23.5,31]];
+function render(t){
+ SCN.forEach(([id,a,b],k)=>{const fin=k==0?1:R(t,a-.25,a+.25);const fout=k==SCN.length-1?1:1-R(t,b-.25,b+.25);$(id).style.opacity=(fin*fout).toFixed(3);
+  const T=$('T'+(k+1));if(T){const q=R(t,a+.05,a+.6);T.style.transform=`translateY(${(1-q)*50}px)`;T.style.opacity=q;}
+  const cd=$(id).querySelector('.card');if(cd){const q=R(t,a+.15,a+.75);cd.style.transform=`translateY(${(1-q)*80}px) scale(${.94+.06*q})`;cd.style.opacity=q;}});
+ tw(SK,t,.8);
+ // S1
+ const s1=R(t,.2,1.0);$('bigS').setAttribute('transform',`translate(540 ${1000-(1-s1)*200}) rotate(${-8+6*Math.sin(t*2)}) scale(${.6+.4*s1})`);tw(G1,t);
+ // S2 quill + writing
+ const q2=C((t-5)/3.5);$('quill').setAttribute('transform',`translate(${560+q2*200} ${590+Math.sin(t*14)*6})`);$('wline').style.strokeDasharray=260;$('wline').style.strokeDashoffset=260*(1-q2);
+ // S3 route + camel
+ const r3=E(C((t-10.2)/3.2));$('routeMask').style.strokeDashoffset=-routeLen*r3;const pt=$('routeMask').getPointAtLength(routeLen*r3);
+ $('camel').setAttribute('transform',`translate(${pt.x} ${pt.y-40+Math.abs(Math.sin(t*9))*-6})`);
+ $('d2').setAttribute('opacity',r3>.45?1:.25);$('l2').setAttribute('opacity',r3>.45?1:.25);$('d3').setAttribute('opacity',r3>.97?1:.25);$('l3').setAttribute('opacity',r3>.97?1:.25);
+ // S4 crown bob, nuts pop
+ $('crown').setAttribute('transform',`translate(460 ${230+Math.sin(t*3)*6}) scale(${.8+.2*R(t,14.6,15.2)})`);$('nuts').setAttribute('opacity',R(t,15.4,16));
+ // S5 ship + potato
+ const sh=E(C((t-19.2)/3.4));const sx=110+700*sh, sy=420-4*240*sh*(1-sh)*1.0;$('ship').setAttribute('transform',`translate(${sx} ${sy-20+Math.sin(t*6)*4}) rotate(${(sh-.5)*-30})`);
+ $('potato').setAttribute('transform',`translate(${sx} ${sy-150-Math.abs(Math.sin(t*5))*16}) rotate(${t*40})`);
+ $('waves').setAttribute('transform',`translate(${Math.sin(t*2)*14} 0)`);
+ // S6 photo
+ const t6=Math.max(0,t-23.5);$('i6').style.transform=`scale(${1.04+0.08*Math.min(t6/6,1)})`;tw(G6,t);
+ [['w1',0],['w2',1.1]].forEach(([w,o])=>{const k=((t+o)%2.6)/2.6;$(w).setAttribute('cy',1350-k*700);$(w).setAttribute('opacity',(Math.sin(k*Math.PI)*.28).toFixed(3));});
+ $('turb').setAttribute('seed',4+Math.floor(t*12)%40);const k6=C((t-24)/2.6);$('sw6').style.left=(-600+k6*2200)+'px';
+ $('T6').style.opacity=R(t,23.9,24.5)*(1-R(t,27.0,27.4));$('T7').style.opacity=R(t,27.3,27.9);$('T7').style.transform=`translateY(${(1-R(t,27.3,27.9))*40}px)`;
+ // narrator + bubble
+ const nIn=R(t,0,.6), nOut=1-R(t,23.2,23.7);$('nar').style.opacity=nIn*nOut;$('nar').style.transform=`translate(${(1-nIn)*-200}px,${Math.sin(t*2.2)*5}px)`;
+ $('head').setAttribute('transform',`rotate(${Math.sin(t*1.3)*3} 200 380)`);
+ const gest=Math.sin(t*2.6);$('armR').setAttribute('transform',`rotate(${-6+gest*9} 300 450)`);
+ const bl=((t%3.3)<.14)?1:0;$('lidL').setAttribute('height',bl*28);$('lidR').setAttribute('height',bl*28);
+ let line=null;LINES.forEach(L=>{if(t>=L[0]-.2&&t<=L[1]+.15)line=L;});
+ const bub=$('bub');if(line){const [a,b,s]=line;const n=Math.floor(C((t-a)/((b-a)*.62))*s.length);$('btxt').textContent=s.slice(0,Math.max(n,0));
+  const talk=t>a&&n<s.length;$('mouth').setAttribute('ry',talk?(5+9*Math.abs(Math.sin(t*17))).toFixed(1):4);
+  const bo=R(t,a-.2,a+.1)*(1-R(t,b-.1,b+.15));bub.style.opacity=bo*nOut;bub.style.transform=`scale(${.92+.08*bo})`;
+  $('browL').setAttribute('transform',`translate(0 ${talk?-4*Math.abs(Math.sin(t*3)):0})`);$('browR').setAttribute('transform',`translate(0 ${talk?-4*Math.abs(Math.sin(t*3)):0})`);}
+ else {bub.style.opacity=0;$('mouth').setAttribute('ry',4);}
+}
+window.render=render;render(0);
+</script></body></html>
