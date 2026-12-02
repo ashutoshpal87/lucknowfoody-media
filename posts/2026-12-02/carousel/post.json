@@ -1,0 +1,29 @@
+{
+ "type": "Carousel, 6 slides",
+ "when": "Wed 2 Dec, 11:00 AM IST",
+ "media": [
+  "slide1.png",
+  "slide2.png",
+  "slide3.png",
+  "slide4.png",
+  "slide5.png",
+  "slide6.png"
+ ],
+ "alt": [
+  "Golden round kachoris frying in hot oil in a kadhai with a perforated ladle, with the headline asking how khasta kachori becomes flaky",
+  "Kachoris slow-frying in a black iron kadhai, with the fact that halwais fry them 15 to 20 minutes on a low flame",
+  "Hands rubbing ghee into flour dough in a steel bowl, explaining moyan, the fat that makes kachori flaky",
+  "Moyan meter chart comparing too little, right and too much ghee to flour: 1:8 hard, 1:4 flaky, 1:2 breaks apart",
+  "Three home tips for flaky kachori over a plate of kachoris: fist test, stiff dough with rest, oil only lightly hot",
+  "Puffed golden kachoris with spiced potato sabzi and tea on a wooden table, a Lucknow winter breakfast"
+ ],
+ "caption": "खस्ता कचौड़ी खस्ता कैसे बनती है? राज़ है मोयन 👇\n\nघर पर खस्ता कचौड़ी की 3 tips slide 5 पर हैं। Save कर लो, Sunday के नाश्ते में काम आएँगी।\n\nमोयन मतलब आटे में घी रगड़कर मिलाना। घी आटे के protein पर परत चढ़ा देता है, तो gluten का लंबा जाल नहीं बनता और कचौड़ी रबड़ जैसी नहीं, परतदार बनती है। फिर 15–20 मिनट धीमी आँच, ताकि अंदर तक कुरकुरी हो। (Source: Harold McGee, On Food and Cooking. 1:4 ghee-आटा = halwai rule of thumb)\n\nरोज़ Lucknow के खाने का एक नया राज़: Follow @lucknowfoody\n\nखस्ता कचौड़ी | khasta kachori | flaky fried kachori | Lucknow breakfast | Lucknow veg food\n\n#lucknowfood #lucknowfoody #khastakachori #lucknowbreakfast #purevegfood",
+ "photos": "Pexels 35897853, 36535279, 35369573, 37212800, 9639258, 8617361",
+ "notes": [
+  "Palette: roasted-brown base #140C05, saffron accent #D9731A, warm gold highlight #FFD25E: fried-gold breakfast on a cold, foggy December morning.",
+  "Facts: fat coats gluten-forming proteins and shortens gluten (Harold McGee, On Food and Cooking, ch. on doughs/pastry). 1:4 ghee:flour and 15-20 min slow fry are labelled as halwai practice, not lab figures.",
+  "Validation (rulebook 10a): 14/14 pass. Facts sourced and labelled; no order/buy/price/delivery words; no episode text; no Roman Hindi on slides; 5 hashtags; pure veg; no shop names; topic not used in last 30 days and different from the day's other 3 slots (kulfi, makhan malai, Awadhi food); slide 1 is a question; slide 2 stands alone as a second cover (hook + hero 15-20 MIN); one main ask = save (caption para 2 + last slide); key line in first 55 chars; keyword line Devanagari|Roman|English; English alt text on all 6; visual check of all 6 slides at full size done.",
+  "FIXED during validation: slide 2 rebuilt as second cover (was a plain context slide); last slide ask changed from a comment question to save; caption reordered so the save ask sits in paragraph 2.",
+  "11c real-and-original (v5): PASS. Slide 1 is a real slow-fry of round kachoris in a kadhai; slides 5-6 show khasta-style puffed puris/kachoris with aloo sabzi and chai, as Lucknow breakfast is served; no AI images; our own design and research. Note: Pexels has no photo labelled khasta kachori, so these are the closest real shots."
+ ]
+}

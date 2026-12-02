@@ -1,0 +1,23 @@
+{
+ "type": "English carousel (Z4), 3 slides",
+ "when": "Wed 2 Dec, 9:30 PM IST",
+ "media": [
+  "slide1.png",
+  "slide2.png",
+  "slide3.png"
+ ],
+ "alt": [
+  "Rumi Darwaza gateway in Lucknow in warm evening haze, with the headline What is Awadhi food and the fact that UNESCO named Lucknow a Creative City of Gastronomy in 2025",
+  "Covered clay cooking pots steaming on a stove, explaining dum: a pot sealed with dough and slow-cooked on a low fire for hours",
+  "Saffron vegetable rice with peas and cashews in a black clay pot, captioned Patience you can taste"
+ ],
+ "caption": "What is Awadhi food? In Lucknow, the secret is patience.\n\nSave this for your first trip to Lucknow.\n\nAwadhi food is the cooking of Awadh, the old kingdom whose capital moved to Lucknow in 1775. Its signature is dum: a handi (a deep pot) sealed with dough and left on a low fire for hours, so the food cooks in its own steam and aroma. In 2025, UNESCO named Lucknow a Creative City of Gastronomy.\n\nSources: UNESCO Creative Cities announcement via UN India (31 Oct 2025) · Michelin Guide, \"What is dum pukht\" · Awadhi cuisine histories\n\nA new taste of Lucknow every day: Follow @lucknowfoody\n\nLucknow food | Awadhi food | dum pukht | Indian vegetarian food | Indian street food\n\n#lucknowfoody #lucknowfood #indianfood #awadhicuisine #incredibleindia",
+ "photos": "Pexels 6501507, 24989144, 12669168",
+ "ratio": "food",
+ "notes": [
+  "Palette: dusk terracotta #C8553D + saffron gold #F2C46D on roasted brown #1A0F0A, from the hazy December evening at Rumi Darwaza.",
+  "Facts: UNESCO Creative City of Gastronomy, announced 31 Oct 2025 (india.un.org/en/304416; Tribune, Deccan Herald). Capital moved Faizabad to Lucknow 1775 under Asaf-ud-Daula. Dum = pot sealed with dough, slow cooked on low flame (Michelin Guide 'What is dum pukht'; Wikipedia Dum pukht). Famine-origin legend deliberately left out (6 Dec Z4 covers Bara Imambara).",
+  "Validation (10a + 11): 15/15 pass. Pure English, no Devanagari; Roman Hindi words explained once (dum, handi); no order/price words; 5 hashtags; pure veg; no shop names; Rumi Darwaza shown only as a city scene; no map; no AI media; one ask = save; key line in first 55 chars; English alt text on all 3; topic not used before; different from the day's other posts (kachori, kulfi, gulab jamun); ledger: food.",
+  "11c real-and-original (v5): PASS. Real Pexels photos only; Rumi Darwaza is the real gate; slide 2 recropped to remove a sauce bottle a Lucknowi would spot; veg saffron rice in a clay handi; our own design, text and research. Lucknowi test: pass."
+ ]
+}
