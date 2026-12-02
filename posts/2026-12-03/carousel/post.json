@@ -1,0 +1,30 @@
+{
+ "type": "Carousel, 6 slides",
+ "when": "Thu 3 Dec, 11:00 AM IST",
+ "media": [
+  "slide1.png",
+  "slide2.png",
+  "slide3.png",
+  "slide4.png",
+  "slide5.png",
+  "slide6.png"
+ ],
+ "alt": [
+  "Fresh green peas in pods and a bowl of shelled peas on a rustic table, headline asking why green peas taste so sweet in winter",
+  "Macro close-up of an open pea pod among shelled peas, with the fact that up to 40% of a pea's sugar can turn to starch within hours of picking",
+  "Pea pods hanging on a green pea plant, explaining that peas are a cool-season crop and cold slows sugar loss",
+  "Bar chart: sweetness at picking 100% versus up to 40% lower a few hours later, as sugar turns to starch",
+  "Three tips over a pile of pea pods: pick bright full pods, shell only before cooking, blanch and freeze extra peas",
+  "Glossy fresh green peas filling the frame, winter's green sweetness"
+ ],
+ "caption": "हरी मटर सर्दी में ही इतनी मीठी क्यों लगती है? Swipe करो 🫛\n\nमटर छाँटने की 3 tips slide 5 पर हैं। Save कर लो, अगली बार मंडी में काम आएँगी।\n\nफली तोड़ते ही मटर की घड़ी चालू हो जाती है: कुछ ही घंटों में दाने की 40% तक चीनी starch बन सकती है। ठंड में ये बदलाव धीमा चलता है, इसीलिए सर्दी की ताज़ी मटर सबसे मीठी लगती है। (Source: University of Illinois Extension; WFLO Commodity Storage Manual; ICAR-IIVR)\n\nरोज़ Lucknow के खाने का एक नया राज़: Follow @lucknowfoody\n\nहरी मटर | hari matar | fresh green peas | Lucknow winter food | Lucknow veg food\n\n#lucknowfood #lucknowfoody #harimatar #sardispecial #purevegfood",
+ "photos": "Pexels 32188889, 32188888, 4750262, 8067747, 17975576, 40137784",
+ "notes": [
+  "Palette: deep forest green base #08150C, pea green accent #3E8E2B, butter yellow highlight #FFD45A: fresh winter produce on a cold December morning (not logo red).",
+  "Facts: up to 40% of sugar converts to starch within a few hours after picking (University of Illinois Extension, peas). Sugar loss slows when peas are cooled near 0 °C (WFLO Commodity Storage Manual, green peas). Sowing Oct-Nov, 65-70 days for Kashi Purvi (ICAR-IIVR pea varieties page). Blanching peas 1.5 min (NCHFP, USDA). Chart scale is illustrative and labelled so.",
+  "Weather: no reliable 3 Dec forecast found in Hindi news (searched); copy stays general 'सर्दी' with no specific temperature or fog claim.",
+  "Validation (10a): 14/14 pass. Facts sourced; no order/buy/price/delivery words; no episode text; no Roman Hindi on slides; 5 hashtags; pure veg; no shop names; topic not used in last 30 days and different from 3 Dec's other slots (शीरमाल, गजक, basket chaat); slide 1 is a question; slide 2 stands alone (hook + 40%); one main ask = save; key line in first 55 chars; keyword line Devanagari|Roman|English; English alt text on all 6; all 6 slides checked at full size.",
+  "FIXED during validation: slides 1-2 were too dark (brightened); removed unsourced 'कई गुना तेज़'; chart label changed from '~60%' to '40% तक कम'; craving slide swapped from frozen peas in a pan to fresh glossy peas; tips slide spacing.",
+  "11c real-and-original: PASS. Real Pexels photos of green peas and pods, no AI; our own research, design and chart. 11a: no AI voice or AI image, so no label needed."
+ ]
+}
