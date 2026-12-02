@@ -1,0 +1,32 @@
+{
+ "type": "Carousel, 6 slides (3 PM Z2 origin story, image version: voice not available)",
+ "when": "Thu 3 Dec, 3:00 PM IST",
+ "media": [
+  "slide1.png",
+  "slide2.png",
+  "slide3.png",
+  "slide4.png",
+  "slide5.png",
+  "slide6.png"
+ ],
+ "alt": [
+  "Round breads baking on the inner wall of a clay tandoor over glowing coals, headline asking why sheermal has an Iranian name",
+  "Close-up of a pile of saffron threads with a word diagram: sheer (milk) plus malidan (to rub, knead) equals sheermal",
+  "Bara Imambara in Lucknow reflected in water, behind a timeline from Iranian kitchens to Nawabi Lucknow in the 1820s-30s to today",
+  "A baker working in a dim tandoor kitchen with a basket, telling the legend of a cook named Mahmood near Firangi Mahal in 1827-37",
+  "Glowing tandoor coals behind four numbered steps: flour kneaded with warm milk, ghee, saffron milk on top, baked on the tandoor wall",
+  "Breads glowing inside a hot tandoor, with the line: tandoor heat, saffron fragrance"
+ ],
+ "caption": "शीरमाल का नाम ईरानी क्यों है? नवाबी रसोई की दास्तान 🫓\n\nये दास्तान उस दोस्त को भेजो जो हर रोटी को \"बस रोटी\" समझता है।\n\nफ़ारसी में \"शीर\" मतलब दूध, और \"मालीदन\" मतलब मलना या गूँधना। यानी शीरमाल, दूध में गूँधी रोटी, ऊपर केसर वाले दूध की परत। कहानी कहती है कि नवाब नसीरुद्दीन हैदर (1827–37) के दौर में फ़िरंगी महल के पास महमूद नाम के एक बावर्ची ने पराठे की जगह ये रोटी बनाई। कुछ किस्से इसे ग़ाज़ीउद्दीन हैदर के दौर का बताते हैं।\n\nSources: Wikipedia (Sheermal) · Gulf News · Live History India · Slurrp · GOYA · Knocksense (the Lucknow origin is a legend)\n\nरोज़ Lucknow के खाने की एक नई दास्तान: Follow @lucknowfoody\n\nशीरमाल | sheermal | saffron milk flatbread | Lucknow food history | Awadhi food\n\n#lucknowfood #lucknowfoody #sheermal #awadhifood #foodhistory",
+ "photos": "Pexels 33436224, 33654800, 33306553, 41252083, 32558924, 37223237",
+ "notes": [
+  "Slot: 3 PM Z2 origin story for 3 Dec. NO SARVAM KEY, so runbook no-key fallback: 6-slide origin-story carousel in 6a style (no fake voiced video). Approval line says 'voice not available, image version'.",
+  "Palette: deep tandoor-brown base #1A0B06, burnt saffron accent #B8461A, saffron-gold highlight #FFB547: saffron and tandoor glow of the dish, warm winter afternoon (not logo red).",
+  "Facts: name from Persian sheer (milk) + malidan (to rub/knead) (Wikipedia 'Sheermal'; Ruchik Randhap; Gulf News). Iranian roots: saffron+sugar typical of Iranian cooking (Gulf News); Wikipedia lists Iran. Today made like naan with warm milk replacing water (Wikipedia). Lucknow legend: cook Mahmood near Firangi Mahal under Nasiruddin Haidar 1827-37 (Live History India, Slurrp, GOYA); some accounts say Ghaziuddin Haidar 1818-27 (Slurrp) - shown on slide 4. Marked 'कहानी कहती है'. Nihari pairing left out (pure veg page). Shop names left out (rule 2).",
+  "Images: no true sheermal photo exists on Pexels (searched 'sheermal', 'saffron bread'). Per 11c no stand-in bread is labelled sheermal; slides use honest tandoor, saffron, Imambara and baker-scene shots with 'तस्वीर' lines. Imambara used as a plain historical backdrop (11f).",
+  "Weather: no claim made (no reliable 3 Dec forecast).",
+  "Validation (10a): 14/14 pass. Facts two sources each, legend marked; no order/buy/price/delivery words; no episode text; no Roman Hindi on slides; 5 hashtags; pure veg; no shop names; topic not in last 30 days and different from 3 Dec's other slots (हरी मटर, गजक, basket chaat); slide 1 is a question; slide 2 stands alone (hook + equation); one main ask = send, naming a person; key line in first 55 chars; keyword line Devanagari|Roman|English; English alt text on all 6; all 6 slides viewed at full size.",
+  "FIXED during validation: slide 4 text sat on top of the basket, re-framed the photo.",
+  "11c real-and-original: PASS (real Pexels photos, our research, design, timeline and word diagram). 11a: no AI voice or AI image, no label."
+ ]
+}

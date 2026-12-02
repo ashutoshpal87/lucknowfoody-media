@@ -1,0 +1,92 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Khand:wght@500;600;700&family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--base:#1A0B06;--acc:#B8461A;--hi:#FFB547;--txt:#FFF4E6}
+body{background:#000}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--base);font-family:Poppins,'Tiro Devanagari Hindi',sans-serif;color:var(--txt);font-variant-numeric:lining-nums}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.12) saturate(1.18) brightness(.88)}
+.vig{position:absolute;inset:0;background:radial-gradient(110% 80% at 60% 55%,rgba(26,11,6,0) 35%,rgba(26,11,6,.75) 100%)}
+.tfade{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(180deg,rgba(26,11,6,.95),rgba(26,11,6,.7) 50%,rgba(26,11,6,0))}
+.bfade{position:absolute;left:0;right:0;bottom:0;height:600px;background:linear-gradient(0deg,rgba(26,11,6,.96),rgba(26,11,6,.6) 55%,rgba(26,11,6,0))}
+.grain{position:absolute;inset:0;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.tag{position:absolute;left:64px;top:60px;padding:10px 22px;border-radius:8px;background:var(--acc);font-family:Khand,Poppins;font-weight:700;font-size:32px;line-height:1;color:#fff}
+.tag.en{font-family:Poppins;font-size:22px;letter-spacing:3px;padding:13px 22px}
+.badge{position:absolute;right:64px;top:52px;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:40px;background:rgba(255,243,230,.12);border:1px solid rgba(255,243,230,.25);font:600 20px Poppins;letter-spacing:3px}
+.badge img{width:46px;height:46px;border-radius:50%;border:2px solid var(--hi)}
+.h{font-family:Khand,sans-serif;font-weight:700;font-size:118px;line-height:1.13;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hl{background:var(--hi);color:#2A1206;padding:0 16px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.num{font-family:Anton,Khand,sans-serif;color:var(--hi);line-height:1;text-shadow:0 0 40px rgba(255,181,71,.35)}
+.src{font:500 20px Poppins;letter-spacing:3px;text-transform:uppercase;color:rgba(255,243,230,.75);margin-top:10px}
+.rule{width:100px;height:8px;border-radius:4px;background:var(--acc);margin:26px 0 20px}
+.body{font-size:36px;line-height:1.5;color:#F3E2D2}
+.body b{color:var(--hi);font-weight:600}
+.body small{font-size:22px;color:rgba(255,243,230,.6)}
+.cta{position:absolute;left:64px;bottom:64px;padding:16px 32px;border-radius:40px;background:var(--hi);color:#2A1206;font:700 28px Poppins}
+.L{position:absolute;left:64px;right:64px}
+.eq{display:flex;align-items:center;gap:22px;margin-top:40px}
+.box{flex:1;padding:26px 18px;border-radius:18px;background:rgba(26,11,6,.72);border:2px solid rgba(255,181,71,.55);text-align:center}
+.box .w{font:700 66px Khand;color:var(--hi);line-height:1.1}.box .m{font-size:28px;color:#F3E2D2;margin-top:6px}
+.op{font:400 70px Anton;color:var(--txt)}
+.tl{position:relative;margin-top:30px;padding-left:70px}
+.tl:before{content:"";position:absolute;left:22px;top:20px;bottom:30px;width:6px;border-radius:3px;background:linear-gradient(var(--hi),var(--acc))}
+.node{position:relative;margin-bottom:46px}.node:before{content:"";position:absolute;left:-62px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--hi);box-shadow:0 0 30px rgba(255,181,71,.7)}
+.node .y{font:700 54px Khand;color:var(--hi);line-height:1.1}.node .d{font-size:32px;line-height:1.45;color:#F3E2D2}.node .src{font-size:17px;margin-top:4px}
+.step{display:flex;gap:28px;align-items:flex-start;margin-bottom:34px}.step .n{font:400 92px Anton;color:var(--hi);line-height:.95;width:70px;text-shadow:0 0 30px rgba(255,181,71,.4)}.step .t{font-size:36px;line-height:1.4;color:#F3E2D2;padding-top:6px}.step .t b{color:#fff;font-family:Khand;font-size:48px;font-weight:700;display:block;line-height:1.1}
+.pc{font:500 18px Poppins;color:rgba(255,244,230,.55);letter-spacing:1px}
+</style></head><body>
+
+<!-- 1 HOOK -->
+<div class="s" id="s1"><img class="bg" src="walls.jpg" style="object-position:50% 40%;filter:contrast(1.1) saturate(1.25) brightness(1.05) sepia(.12)"><div class="vig"></div><div class="tfade" style="height:700px"></div><div class="bfade" style="height:520px"></div><div class="grain"></div>
+ <div class="tag">नवाबी दास्तान</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:165px"><div class="h">शीरमाल का<br>नाम <span class="hl">ईरानी</span><br>क्यों है?</div></div>
+ <div class="L" style="top:930px"><div class="num" style="font-family:Khand;font-weight:700;font-size:150px">शीर = दूध</div><div class="src">persian "sheer" means milk · wikipedia · gulf news</div></div>
+ <div class="cta">5 स्लाइड में पूरी दास्तान ▶</div></div>
+
+<!-- 2 SECOND COVER -->
+<div class="s" id="s2"><img class="bg" src="saffron.jpg" style="object-position:50% 50%;filter:contrast(1.08) saturate(1.2) brightness(.8)"><div class="vig"></div><div class="tfade" style="height:820px"></div><div class="bfade" style="height:560px"></div><div class="grain"></div>
+ <div class="tag">नाम का राज़</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:160px"><div class="h" style="font-size:104px">पानी नहीं,<br><span class="hl">दूध में गूँधी</span> रोटी</div>
+  <div class="eq"><div class="box"><div class="w">शीर</div><div class="m">दूध</div></div><div class="op">+</div><div class="box"><div class="w">मालीदन</div><div class="m">मलना, गूँधना</div></div><div class="op">=</div><div class="box" style="background:var(--hi);border-color:var(--hi)"><div class="w" style="color:#2A1206">शीरमाल</div><div class="m" style="color:#2A1206">दूध में मली रोटी</div></div></div>
+  <div class="src">persian: sheer (milk) + malidan (to rub, knead) · wikipedia · ruchik randhap</div></div>
+ <div class="L" style="top:1000px"><div class="rule"></div><div class="body">आटा <b>गुनगुने दूध</b> में गूँधा जाता है, और ऊपर <b>केसर वाले दूध</b> की परत। इसीलिए रंग सुनहरा-केसरी।</div></div></div>
+
+<!-- 3 TIMELINE -->
+<div class="s" id="s3"><img class="bg" src="imambara.jpg" style="object-position:50% 45%;filter:contrast(1.08) saturate(1.05) brightness(.62) sepia(.25)"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,11,6,.92),rgba(26,11,6,.55))"></div><div class="grain"></div>
+ <div class="tag">सफ़र</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:160px"><div class="h" style="font-size:100px">ईरान से<br><span class="hl">नवाबी रसोई</span> तक</div>
+  <div class="tl" style="margin-top:56px">
+   <div class="node"><div class="y">ईरानी रसोई</div><div class="d">केसर और मीठे वाली दूध की रोटी, नाम भी फ़ारसी</div><div class="src">wikipedia · gulf news</div></div>
+   <div class="node"><div class="y">1820–30 का दशक</div><div class="d">अवध के बादशाहों का Lucknow, शाही रसोइयों के नए प्रयोग</div><div class="src">live history india · slurrp</div></div>
+   <div class="node"><div class="y">आज</div><div class="d">पुराने Lucknow की गलियों में, आज भी तंदूर से</div><div class="src">goya · knocksense</div></div>
+  </div></div>
+ <div class="L" style="bottom:56px"><div class="pc">तस्वीर: बड़ा इमामबाड़ा, Lucknow</div></div>
+ <div class="cta" style="left:auto;right:64px">कहानी आगे ▶</div></div>
+
+<!-- 4 LEGEND -->
+<div class="s" id="s4"><img class="bg" src="baker.jpg" style="object-position:50% 0%;filter:contrast(1.12) saturate(1.15) brightness(.9)"><div class="vig"></div><div class="tfade" style="height:1000px;opacity:.97"></div><div class="grain"></div>
+ <div class="tag">कहानी कहती है</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:160px"><div class="h" style="font-size:104px">एक बावर्ची,<br><span class="hl">एक नई रोटी</span></div>
+  <div class="num" style="font-size:120px;margin-top:20px">1827–37</div><div class="src">reign of nasiruddin haidar, king of awadh · legend per live history india, slurrp</div>
+  <div class="rule"></div><div class="body">कहानी कहती है: <b>फ़िरंगी महल</b> के पास महमूद नाम के एक बावर्ची ने पराठे की जगह एक नई रोटी बनाई, दूध, घी और केसर वाली। यही कहलाई <b>शीरमाल</b>।<br><small>कुछ किस्से इसे ग़ाज़ीउद्दीन हैदर (1818–27) के दौर का बताते हैं।</small></div></div>
+ <div class="L" style="bottom:56px"><div class="pc">तस्वीर: एक तंदूर रसोई का दृश्य</div></div></div>
+
+<!-- 5 HOW -->
+<div class="s" id="s5"><img class="bg" src="coals.jpg" style="object-position:50% 60%;filter:contrast(1.1) saturate(1.15) brightness(.55)"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,11,6,.9),rgba(26,11,6,.55) 60%,rgba(26,11,6,.85))"></div><div class="grain"></div>
+ <div class="tag">कैसे बनती है</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:160px"><div class="h" style="font-size:100px">चार चीज़ें,<br><span class="hl">एक तंदूर</span></div>
+  <div style="margin-top:56px">
+   <div class="step"><div class="n">1</div><div class="t"><b>मैदा + गुनगुना दूध</b>पानी की जगह दूध से गूँधा आटा</div></div>
+   <div class="step"><div class="n">2</div><div class="t"><b>घी</b>आटे में मिला, ताकि रोटी नरम बने</div></div>
+   <div class="step"><div class="n">3</div><div class="t"><b>केसर वाला दूध</b>ऊपर से लगाया, सुनहरा-केसरी रंग</div></div>
+   <div class="step"><div class="n">4</div><div class="t"><b>तंदूर की दीवार</b>तेज़ आँच पर सिंकाई</div></div>
+  </div></div>
+ <div class="L" style="bottom:56px"><div class="src">wikipedia · ruchik randhap (recipe)</div></div></div>
+
+<!-- 6 CRAVING -->
+<div class="s" id="s6"><img class="bg" src="glow.jpg" style="object-position:50% 50%;filter:contrast(1.12) saturate(1.3) brightness(1.05)"><div class="vig"></div><div class="bfade" style="height:640px"></div><div class="grain"></div>
+ <div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="bottom:250px"><div class="h" style="font-size:96px">तंदूर की आँच,<br><span class="hl">केसर की खुशबू</span></div>
+  <div class="body" style="margin-top:22px">ये दास्तान उस दोस्त को भेजो जो हर रोटी को <b>"बस रोटी"</b> समझता है।</div></div>
+ <div class="L" style="bottom:70px"><div class="body" style="font-size:30px">रोज़ Lucknow के खाने की एक नई दास्तान: <b>Follow @lucknowfoody</b></div></div></div>
+</body></html>
