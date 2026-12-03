@@ -1,0 +1,70 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Khand:wght@500;600;700&family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--base:#0D1424;--acc:#E07A2F;--hi:#FFE3A8;--txt:#F6F2EA}
+body{background:#000}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--base);font-family:Poppins,'Tiro Devanagari Hindi',sans-serif;color:var(--txt);font-variant-numeric:lining-nums}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.12) saturate(1.18) brightness(.88)}
+.vig{position:absolute;inset:0;background:radial-gradient(110% 80% at 60% 55%,rgba(13,20,36,0) 35%,rgba(13,20,36,.75) 100%)}
+.tfade{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(180deg,rgba(13,20,36,.95),rgba(13,20,36,.7) 50%,rgba(13,20,36,0))}
+.bfade{position:absolute;left:0;right:0;bottom:0;height:600px;background:linear-gradient(0deg,rgba(13,20,36,.96),rgba(13,20,36,.6) 55%,rgba(13,20,36,0))}
+.grain{position:absolute;inset:0;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.tag{position:absolute;left:64px;top:60px;padding:10px 22px;border-radius:8px;background:var(--acc);font-family:Khand,Poppins;font-weight:700;font-size:32px;line-height:1;color:#fff}
+.tag.en{font-family:Poppins;font-size:22px;letter-spacing:3px;padding:13px 22px}
+.badge{position:absolute;right:64px;top:52px;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:40px;background:rgba(255,243,230,.12);border:1px solid rgba(255,243,230,.25);font:600 20px Poppins;letter-spacing:3px}
+.badge img{width:46px;height:46px;border-radius:50%;border:2px solid var(--hi)}
+.h{font-family:Khand,sans-serif;font-weight:700;font-size:118px;line-height:1.13;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hl{background:var(--hi);color:#1A1410;padding:0 16px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.num{font-family:Anton,Khand,sans-serif;color:var(--hi);line-height:1;text-shadow:0 0 40px rgba(255,210,94,.35)}
+.src{font:500 20px Poppins;letter-spacing:3px;text-transform:uppercase;color:rgba(255,243,230,.75);margin-top:10px}
+.rule{width:100px;height:8px;border-radius:4px;background:var(--acc);margin:26px 0 20px}
+.body{font-size:36px;line-height:1.5;color:#F3E2D2}
+.body b{color:var(--hi);font-weight:600}
+.body small{font-size:22px;color:rgba(255,243,230,.6)}
+.cta{position:absolute;left:64px;bottom:64px;padding:16px 32px;border-radius:40px;background:var(--hi);color:#1A1410;font:700 28px Poppins}
+.L{position:absolute;left:64px;right:64px}
+</style></head><body>
+<!-- 1 HOOK -->
+<div class="s" id="s1"><img class="bg" src="pot.jpg" style="object-position:50% 45%;filter:contrast(1.08) saturate(1.05) brightness(1.05)"><div class="vig"></div><div class="tfade" style="height:700px;opacity:.9"></div><div class="bfade" style="height:440px"></div><div class="grain"></div>
+ <div class="tag">सर्दी स्पेशल · किचन TIP</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:170px"><div class="h">सर्दी में दही<br><span class="hl">क्यों नहीं</span> जमता?</div></div>
+ <div class="L" style="top:930px"><div class="num" style="font-size:170px">43°C</div><div class="src" style="letter-spacing:0">दही वाले बैक्टीरिया का favourite तापमान · UAF Extension</div></div>
+ <div class="cta">SWIPE: 3 TIPS ▶</div></div>
+
+<!-- 2 SECOND COVER -->
+<div class="s" id="s2"><img class="bg" src="milk.jpg" style="object-position:40% 55%;filter:contrast(1.1) saturate(1.15) brightness(1.1)"><div class="vig"></div><div class="tfade" style="height:1100px"></div><div class="bfade" style="height:300px"></div><div class="grain"></div>
+ <div class="tag">असली वजह</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="h" style="font-size:92px">बैक्टीरिया को भी<br><span class="hl">ठंड लगती है</span></div>
+  <div class="num" style="font-size:200px;margin-top:16px">11°C</div><div class="src" style="letter-spacing:0">Lucknow · दिसंबर की औसत न्यूनतम रात · IMD climatology</div>
+  <div class="rule"></div><div class="body">दही जमाने वाले बैक्टीरिया <b>गुनगुने में तेज़</b> काम करते हैं। ठंडी रसोई में वो धीमे पड़ जाते हैं, तो दही देर से और <b>पतला</b> जमता है।</div></div></div>
+
+<!-- 3 DATA -->
+<div class="s" id="s3"><img class="bg" src="bowl.jpg" style="object-position:50% 70%;filter:contrast(1.05) saturate(1.05) brightness(.7)"><div class="vig"></div><div class="tfade" style="height:1350px;opacity:.85"></div><div class="grain"></div>
+ <div class="tag">घड़ी देखो</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:170px"><div class="h" style="font-size:96px">दही जमने में<br><span class="hl">कितना वक़्त?</span></div></div>
+ <svg style="position:absolute;left:64px;top:520px" width="952" height="470" viewBox="0 0 952 470">
+  <g font-family="Poppins, 'Tiro Devanagari Hindi'" fill="#F6F2EA">
+   <text x="0" y="40" font-size="34" font-weight="600">गुनगुना (लगभग 43°C)</text>
+   <rect x="0" y="62" width="380" height="74" rx="14" fill="#E07A2F"/><text x="400" y="113" font-size="40" font-weight="700" fill="#FFE3A8">4–6 घंटे</text>
+   <text x="0" y="230" font-size="34" font-weight="600">ठंडी रसोई (सर्दी की रात)</text>
+   <rect x="0" y="252" width="880" height="74" rx="14" fill="#5B7BA6"/><text x="30" y="303" font-size="40" font-weight="700">8–12+ घंटे, और पतला</text>
+   <text x="0" y="420" font-size="22" letter-spacing="3" fill="#F6F2EA" fill-opacity=".75">SOURCE: UNIV. OF ALASKA FAIRBANKS EXTENSION · ASK EXTENSION</text></g></svg>
+ <div class="L" style="bottom:90px"><div class="body">यानी दिक़्क़त दूध या जामन की नहीं, <b>तापमान</b> की है।</div></div></div>
+
+<!-- 4 TIPS -->
+<div class="s" id="s4"><img class="bg" src="dish.jpg" style="object-position:50% 60%;filter:contrast(1.05) brightness(.6)"><div class="vig"></div><div class="tfade" style="height:1350px;opacity:.8"></div><div class="grain"></div>
+ <div class="tag">3 TIPS · SAVE करो</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:170px"><div class="h" style="font-size:96px">सर्दी में भी<br><span class="hl">गाढ़ा दही</span></div>
+  <div style="margin-top:50px;display:flex;flex-direction:column;gap:34px">
+   <div class="body"><b style="font-family:Anton;font-size:56px;margin-right:18px">1</b>दूध <b>गुनगुना</b> रखो: उँगली डालो तो गरम लगे, पर 10 सेकंड रख सको।</div>
+   <div class="body"><b style="font-family:Anton;font-size:56px;margin-right:18px">2</b>जामन <b>ताज़ा</b> हो: एक कटोरी दूध में 1–2 चम्मच कल का दही, अच्छे से मिलाओ।</div>
+   <div class="body"><b style="font-family:Anton;font-size:56px;margin-right:18px">3</b>बर्तन को <b>गरम</b> रखो: casserole या डिब्बे में रखकर कपड़े में लपेटो, गैस के पास (ऊपर नहीं)।</div></div>
+  <div class="src" style="margin-top:30px">Milk temperature and starter guide · UAF Extension</div></div></div>
+
+<!-- 5 CRAVING -->
+<div class="s" id="s5"><img class="bg" src="bowls.jpg" style="object-position:50% 40%;filter:contrast(1.08) saturate(1.1) brightness(1.05)"><div class="vig" style="opacity:.6"></div><div class="tfade" style="height:380px;opacity:.7"></div><div class="bfade" style="height:420px"></div><div class="grain"></div>
+ <div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="h" style="font-size:100px">चम्मच खड़ी हो जाए,<br><span class="hl">ऐसा दही</span></div></div>
+ <div class="L" style="bottom:70px;text-align:center"><div style="display:inline-flex;padding:16px 34px;border-radius:40px;background:var(--hi);color:#1A1410;font:700 30px Poppins">SAVE करो · Follow @lucknowfoody</div></div></div>
+</body></html>
