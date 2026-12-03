@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--base:#160C0A;--acc:#8C2F39;--hi:#F2C46D;--txt:#FFF6EA}
+body{background:#000}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--base);font-family:Poppins,sans-serif;color:var(--txt);font-variant-numeric:lining-nums}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.1) saturate(1.15) brightness(.9)}
+.vig{position:absolute;inset:0;background:radial-gradient(110% 80% at 55% 55%,rgba(22,12,10,0) 35%,rgba(22,12,10,.78) 100%)}
+.tfade{position:absolute;left:0;right:0;top:0;height:760px;background:linear-gradient(180deg,rgba(22,12,10,.95),rgba(22,12,10,.7) 50%,rgba(22,12,10,0))}
+.bfade{position:absolute;left:0;right:0;bottom:0;height:600px;background:linear-gradient(0deg,rgba(22,12,10,.96),rgba(22,12,10,.6) 55%,rgba(22,12,10,0))}
+.grain{position:absolute;inset:0;opacity:.15;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.tag{position:absolute;left:64px;top:60px;padding:13px 22px;border-radius:8px;background:var(--acc);font:600 22px Poppins;letter-spacing:3px;color:#fff}
+.badge{position:absolute;right:64px;top:52px;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:40px;background:rgba(255,244,232,.12);border:1px solid rgba(255,244,232,.25);font:600 20px Poppins;letter-spacing:3px}
+.badge img{width:46px;height:46px;border-radius:50%;border:2px solid var(--hi)}
+.h{font-family:'Playfair Display',serif;font-weight:900;font-size:104px;line-height:1.08;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hl{background:var(--hi);color:#1E0F07;padding:0 16px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.num{font-family:Anton,sans-serif;color:var(--hi);line-height:1;text-shadow:0 0 40px rgba(242,196,109,.35)}
+.src{font:500 20px Poppins;letter-spacing:3px;text-transform:uppercase;color:rgba(255,244,232,.75);margin-top:10px}
+.rule{width:100px;height:8px;border-radius:4px;background:var(--acc);margin:26px 0 20px}
+.body{font-size:36px;line-height:1.45;color:#F3E4D4}
+.body b{color:var(--hi);font-weight:600}
+.body i{font-family:'Playfair Display',serif;font-style:italic;font-weight:600}
+.cta{position:absolute;left:64px;bottom:64px;padding:16px 32px;border-radius:40px;background:var(--hi);color:#1E0F07;font:700 28px Poppins}
+.L{position:absolute;left:64px;right:64px}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1"><img class="bg" src="cover.jpg" style="object-position:58% 50%;filter:contrast(1.08) saturate(1.15) brightness(1.02)"><div class="vig" style="opacity:.55"></div><div class="tfade" style="height:640px;opacity:.95"></div><div class="bfade" style="height:520px"></div><div class="grain"></div>
+ <div class="tag">LUCKNOW · FOOD 101</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:170px"><div class="h" style="font-size:96px">The kebab that <span class="hl">melts.</span></div><div class="body" style="margin-top:22px;font-size:38px">Lucknow's <b>galouti</b>, made vegetarian.</div></div>
+ <div class="L" style="bottom:170px"><div class="src" style="font-size:24px">Think the softest veggie burger patty you've had. Then softer.</div></div>
+ <div class="cta">SWIPE: THE STORY ▶</div></div>
+
+<!-- 2 STORY -->
+<div class="s" id="s2"><img class="bg" src="rajma.jpg" style="object-position:50% 50%;transform:scale(1.25)"><div class="vig"></div><div class="tfade" style="height:900px"></div><div class="bfade" style="height:560px"></div><div class="grain"></div>
+ <div class="tag">THE STORY</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="h" style="font-size:84px">Made for a nawab <span class="hl">with no teeth</span></div>
+  <div class="rule"></div><div class="body">Legend says a Lucknow nawab lost his teeth, so his cooks made a kebab soft enough to melt. <i>Galouti</i> means "melts in the mouth".</div><div class="src">Sources: Outlook Traveller · Esquire India</div></div>
+ <div class="L" style="bottom:80px"><div class="body" style="font-size:36px">The veggie version swaps the meat for <b>kidney beans (rajma)</b>, mashed silky smooth with fried onion and spices.</div><div class="src">Source: Tarla Dalal · Slurrp</div></div></div>
+
+<!-- 3 HOW IT'S EATEN -->
+<div class="s" id="s3"><img class="bg" src="paratha.jpg" style="object-position:50% 50%;transform:scale(1.15)"><div class="vig"></div><div class="tfade" style="height:560px"></div><div class="bfade" style="height:640px"></div><div class="grain"></div>
+ <div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="h" style="font-size:92px">How Lucknow eats it: <span class="hl">on a warm paratha.</span></div></div>
+ <div class="L" style="bottom:70px;text-align:center"><div class="body" style="font-size:36px">A soft patty on flaky flatbread, with raw onion rings and mint chutney. That's the whole plate.</div>
+  <div style="display:inline-flex;margin-top:24px;padding:14px 30px;border-radius:40px;background:var(--hi);color:#1E0F07;font:700 28px Poppins">SAVE for your Lucknow trip · Follow @lucknowfoody</div></div></div>
+</body></html>
