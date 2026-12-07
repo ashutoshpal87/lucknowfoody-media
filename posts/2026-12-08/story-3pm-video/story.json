@@ -1,0 +1,17 @@
+{
+"title": "आलू: परदेसी जो अपना बन गया",
+"words_per_sec": 2.2,
+"gap": 0.3,
+"speaker": "ratan",
+"pace": 0.9,
+"segments": [
+{"text": "आलू… आज हर थाली में है, पर ये परदेसी है।", "shot": {"clip": "c_39564565.mp4", "start": 3.0}, "tag": "दास्तान-ए-ज़ायका", "title": "आलू: <span class=hl>परदेसी</span> जो अपना बन गया"},
+{"text": "इसका घर दक्षिण अमेरिका के पहाड़ थे, जहाज़ों ने इसे दुनिया भर पहुँचाया।", "shot": {"clip": "c_33789659.mp4", "start": 0.0}, "fact": "Andes से", "src": "Atlas Obscura · Slurrp"},
+{"text": "भारत लाने का श्रेय, अक्सर पुर्तगालियों को दिया जाता है।", "shot": {"clip": "c_7312343.mp4", "start": 28.0}, "fact": "पुर्तगाली?", "src": "Atlas Obscura · Scroll"},
+{"text": "सबसे पुराना ज़िक्र 1615 का है, आसफ़ ख़ाँ की दावत में आलू परोसे गए।", "shot": {"clip": "c_38448753.mp4", "start": 0.5}, "fact": "1615", "src": "ICAR · Heidelberg Univ."},
+{"text": "फिर अंग्रेज़ों के दौर में, मुफ़्त बीज बाँटकर इसकी खेती फैलाई गई।", "shot": {"clip": "c_7312343.mp4", "start": 48.0}, "fact": "मुफ़्त बीज", "src": "Atlas Obscura · Slurrp"},
+{"text": "आज उत्तर प्रदेश, देश का करीब एक-तिहाई आलू उगाता है।", "shot": {"clip": "c_29695848.mp4", "start": 4.0}, "fact": "1/3 आलू", "src": "ICAR Potato Journal · FreshPlaza"},
+{"text": "और लखनऊ में? गरम टिक्की, दम आलू, और कचौड़ी के साथ आलू।", "shot": {"clip": "c_31801687.mp4", "start": 0.3}},
+{"text": "आपका फ़ेवरेट आलू वाला खाना? Comment करो।", "shot": {"clip": "c_39564565.mp4", "start": 15.0}, "endcard": true, "question": "आपका फ़ेवरेट आलू वाला खाना?", "sub2": "Comment करो 👇", "cta": "FOLLOW · Comment करो ▶"}
+]
+}
