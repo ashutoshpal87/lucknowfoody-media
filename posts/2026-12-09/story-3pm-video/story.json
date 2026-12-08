@@ -1,0 +1,17 @@
+{
+"title": "चीनी: भारत ने दुनिया को दी मिठास",
+"words_per_sec": 2.2,
+"gap": 0.3,
+"speaker": "ratan",
+"pace": 0.9,
+"segments": [
+{"text": "आपकी चाय की चीनी… असल में भारत की देन है।", "shot": {"clip": "c_10551703.mp4", "start": 2.0}, "tag": "दास्तान-ए-ज़ायका", "title": "चीनी: भारत ने दुनिया को दी <span class=hl>मिठास</span>"},
+{"text": "संस्कृत में इसे शर्करा कहते थे, यहीं से बना English का sugar.", "shot": {"clip": "c_7456830.mp4", "start": 0.5}, "fact": "शर्करा → sugar", "src": "Wikipedia · Tasting Table"},
+{"text": "चीनी के दानों को खण्ड कहा जाता था, इसी से निकला शब्द candy.", "shot": {"clip": "c_7793218.mp4", "start": 2.0}, "fact": "खण्ड → candy", "src": "Wikipedia · Tasting Table"},
+{"text": "माना जाता है, गुप्त काल में करीब सोलह सौ साल पहले, गन्ने के रस से दाने बनाना सीखा गया।", "shot": {"clip": "c_37283360.mp4", "start": 2.0}, "fact": "गुप्त काल", "src": "Wikipedia · Superscout"},
+{"text": "सिकंदर के सेनापति नियार्कस ने लिखा, यहाँ एक सरकंडा है जो बिना मधुमक्खी के शहद देता है।", "shot": {"clip": "c_38517332.mp4", "start": 0.5}, "fact": "सरकंडे का शहद", "src": "Strabo · Tricycle"},
+{"text": "फिर अरब व्यापारी इसे फ़ारस से भूमध्य सागर तक ले गए।", "shot": {"clip": "c_5987685.mp4", "start": 1.0}, "fact": "अरब व्यापार", "src": "Wikipedia · Alcademics"},
+{"text": "और आज, देश का करीब आधा गन्ना हमारा उत्तर प्रदेश उगाता है।", "shot": {"clip": "c_11176588.mp4", "start": 1.0}, "fact": "~½ गन्ना", "src": "IBEF · ICAR"},
+{"text": "आपकी चाय में कितनी चम्मच चीनी? Comment करो।", "shot": {"clip": "c_37219155.mp4", "start": 20.0}, "endcard": true, "question": "आपकी चाय में कितनी चम्मच चीनी?", "sub2": "Comment करो 👇", "cta": "FOLLOW · Comment करो ▶"}
+]
+}
