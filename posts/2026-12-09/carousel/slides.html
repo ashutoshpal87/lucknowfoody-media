@@ -1,0 +1,62 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Khand:wght@500;600;700&family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--base:#2B140C;--acc:#C2412D;--hi:#F2C94C;--txt:#F6F2EA}
+body{background:#000}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--base);font-family:Poppins,'Tiro Devanagari Hindi',sans-serif;color:var(--txt);font-variant-numeric:lining-nums}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.03) saturate(1.04) brightness(1.0)}
+.vig{position:absolute;inset:0;background:radial-gradient(110% 80% at 60% 55%,rgba(42,18,11,0) 35%,rgba(43,20,12,.45) 100%)}
+.tfade{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(180deg,rgba(43,20,12,.84),rgba(43,20,12,.5) 50%,rgba(42,18,11,0))}
+.bfade{position:absolute;left:0;right:0;bottom:0;height:600px;background:linear-gradient(0deg,rgba(43,20,12,.86),rgba(43,20,12,.45) 55%,rgba(42,18,11,0))}
+.grain{display:none;position:absolute;inset:0;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.tag{position:absolute;left:64px;top:60px;padding:10px 22px;border-radius:8px;background:var(--acc);font-family:Khand,Poppins;font-weight:700;font-size:32px;line-height:1;color:#fff}
+.tag.en{font-family:Poppins;font-size:22px;letter-spacing:3px;padding:13px 22px}
+.badge{position:absolute;right:64px;top:52px;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:40px;background:rgba(255,243,230,.12);border:1px solid rgba(255,243,230,.25);font:600 20px Poppins;letter-spacing:3px}
+.badge img{width:46px;height:46px;border-radius:50%;border:2px solid var(--hi)}
+.h{font-family:Khand,sans-serif;font-weight:700;font-size:118px;line-height:1.13;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hl{background:var(--hi);color:#1A1410;padding:0 16px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.num{font-family:Anton,Khand,sans-serif;color:var(--hi);line-height:1;text-shadow:0 0 40px rgba(255,210,94,.35)}
+.src{font:500 20px Poppins;letter-spacing:3px;text-transform:uppercase;color:rgba(255,243,230,.75);margin-top:10px}
+.rule{width:100px;height:8px;border-radius:4px;background:var(--acc);margin:26px 0 20px}
+.body{font-size:36px;line-height:1.5;color:#F3E2D2}
+.body b{color:var(--hi);font-weight:600}
+.body small{font-size:22px;color:rgba(255,243,230,.6)}
+.cta{position:absolute;left:64px;bottom:64px;padding:16px 32px;border-radius:40px;background:var(--hi);color:#1A1410;font:700 28px Poppins}
+.L{position:absolute;left:64px;right:64px}
+</style></head><body>
+<!-- 1 COVER: SPLIT -->
+<div class="s" id="s1">
+ <img src="tom1.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:40% 55%;clip-path:polygon(0 0,58% 0,42% 100%,0 100%);filter:contrast(1.03) saturate(1.04)">
+ <img src="corn1.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%;clip-path:polygon(58% 0,100% 0,100% 100%,42% 100%);filter:contrast(1.03) saturate(1.04)">
+ <svg style="position:absolute;inset:0" width="1080" height="1350"><line x1="626" y1="0" x2="454" y2="1350" stroke="#F2C94C" stroke-width="10"/></svg>
+ <div class="tfade" style="height:760px;opacity:1"></div><div class="bfade" style="height:430px"></div><div class="grain"></div>
+ <div class="tag">आप बताओ · VOTE</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:160px"><div class="h" style="font-size:104px">टमाटर सूप<br>या <span class="hl">स्वीट कॉर्न?</span></div><div class="body" style="margin-top:14px;font-size:40px">सर्दी की शाम, कटोरी में कौन सा सूप?</div></div>
+ <div style="position:absolute;left:64px;bottom:170px;font-family:Anton;font-size:150px;color:#F2C94C;text-shadow:0 6px 30px rgba(0,0,0,.6)">1</div>
+ <div style="position:absolute;right:64px;bottom:170px;font-family:Anton;font-size:150px;color:#F2C94C;text-shadow:0 6px 30px rgba(0,0,0,.6)">2</div>
+ <div class="cta">SWIPE करो, फिर VOTE ▶</div></div>
+
+<!-- 2 RAJMA -->
+<div class="s" id="s2"><img class="bg" src="tom2.jpg" style="object-position:50% 50%"><div class="vig"></div><div class="tfade" style="height:640px"></div><div class="bfade" style="height:520px"></div><div class="grain"></div>
+ <div class="tag">टीम 1</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="num" style="font-size:170px">1</div><div class="h" style="font-size:110px">टमाटर <span class="hl">सूप</span></div></div>
+ <div class="L" style="bottom:90px"><div class="body" style="font-size:40px">खट्टा-मीठा, गाढ़ा और लाल, ऊपर ताज़े हरे पत्ते।</div></div></div>
+
+<!-- 3 CHOLE -->
+<div class="s" id="s3"><img class="bg" src="corn1.jpg" style="object-position:50% 62%"><div class="vig"></div><div class="tfade" style="height:640px"></div><div class="bfade" style="height:520px"></div><div class="grain"></div>
+ <div class="tag">टीम 2</div><div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:150px"><div class="num" style="font-size:170px">2</div><div class="h" style="font-size:110px">स्वीट कॉर्न <span class="hl">सूप</span></div></div>
+ <div class="L" style="bottom:90px"><div class="body" style="font-size:40px">मक्के के मीठे दाने, हल्का गाढ़ा सूप, ऊपर हरा प्याज़।</div></div></div>
+
+<!-- 4 VOTE -->
+<div class="s" id="s4">
+ <img src="tom3.jpg" style="position:absolute;left:0;top:0;width:540px;height:1350px;object-fit:cover;object-position:50% 40%;filter:contrast(1.03) saturate(1.04) brightness(.7)">
+ <img src="corn2.jpg" style="position:absolute;left:540px;top:0;width:540px;height:1350px;object-fit:cover;object-position:45% 60%;filter:contrast(1.03) saturate(1.04) brightness(.7)">
+ <div style="position:absolute;inset:0;background:rgba(43,20,12,.38)"></div><div class="vig" style="opacity:.9"></div><div class="grain"></div>
+ <div class="badge"><img src="avatar.jpg">LUCKNOW FOODY</div>
+ <div class="L" style="top:360px;text-align:center"><div class="h" style="font-size:120px">आपका vote?</div>
+  <div style="display:flex;justify-content:center;gap:60px;margin-top:40px"><div style="width:230px;height:230px;border-radius:50%;background:#C2412D;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:150px;color:#fff;box-shadow:0 10px 40px rgba(0,0,0,.5)">1</div><div style="width:230px;height:230px;border-radius:50%;background:#F2C94C;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:150px;color:#2A120B;box-shadow:0 10px 40px rgba(0,0,0,.5)">2</div></div>
+  <div class="body" style="margin-top:40px;font-size:42px">Comment में बस <b>1</b> या <b>2</b> लिखो 👇</div></div>
+ <div class="L" style="bottom:80px;text-align:center"><div style="display:inline-flex;padding:14px 30px;border-radius:40px;background:var(--hi);color:#1A1410;font:700 28px Poppins">रोज़ Lucknow का एक नया स्वाद · Follow @lucknowfoody</div></div></div>
+</body></html>
