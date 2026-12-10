@@ -1,0 +1,16 @@
+{
+"title": "हलवा: नाम अरबी, स्वाद हिंदुस्तानी",
+"words_per_sec": 2.2,
+"gap": 0.3,
+"speaker": "ratan",
+"pace": 0.9,
+"segments": [
+{"text": "हलवा… सुनने में कितना देसी लगता है, है ना?", "shot": {"photo": "p_35532835.jpg"}, "tag": "दास्तान-ए-ज़ायका", "title": "हलवा: नाम <span class=hl>अरबी</span>, स्वाद हिंदुस्तानी"},
+{"text": "पर इसका नाम अरबी शब्द हुल्व से आया है, मतलब मीठा।", "shot": {"photo": "p_38163947.jpg"}, "fact": "हुल्व = मीठा", "src": "Wikipedia · The Better India"},
+{"text": "लखनऊ के लेखक अब्दुल हलीम शरर ने लिखा, हलवा फ़ारस होते हुए हिंदुस्तान आया।", "shot": {"photo": "p_37336727.jpg"}, "fact": "गुज़िश्ता लखनऊ", "src": "Scroll · The Better India"},
+{"text": "माना जाता है, दिल्ली सल्तनत के दौर में इसका चलन बढ़ा।", "shot": {"clip": "c_31847861.mp4", "start": 1.0}, "fact": "दिल्ली सल्तनत", "src": "Scroll · Cadbury Desserts Corner"},
+{"text": "फिर हिंदुस्तान ने इसे अपना बना लिया: सूजी, गाजर, मूंग दाल।", "shot": {"photo": "p_20689161.jpg"}, "fact": "सूजी · गाजर", "src": "Scroll · The Better India"},
+{"text": "और लखनऊ की सर्दी में, घी की ख़ुशबू वाला गरम गाजर का हलवा।", "shot": {"clip": "c_40993305.mp4", "start": 2.0}},
+{"text": "आपका favourite हलवा कौन सा? Comment करो।", "shot": {"photo": "p_20446403.jpg"}, "endcard": true, "question": "आपका favourite हलवा कौन सा?", "sub2": "Comment करो 👇", "cta": "FOLLOW · Comment करो ▶"}
+]
+}
