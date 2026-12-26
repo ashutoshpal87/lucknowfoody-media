@@ -1,0 +1,15 @@
+{
+"title": "इलायची: हमारी, पर सबसे ज़्यादा Guatemala से",
+"words_per_sec": 1.8,
+"gap": 0.4,
+"speaker": "ratan",
+"pace": 0.9,
+"segments": [
+{"text": "चाय हो या खीर, लखनऊ में इलायची के बिना बात नहीं बनती।", "shot": {"photo": "p_9142634.jpg"}, "tag": "दास्तान-ए-ज़ायका", "title": "इलायची: हमारी, पर <span class=hl>Guatemala</span> आगे?"},
+{"text": "हरी इलायची असल में भारत की है, पश्चिमी घाट के जंगलों की।", "shot": {"clip": "c_32899949.mp4", "start": 0.5}, "fact": "पश्चिमी घाट", "src": "Wikipedia · USAID"},
+{"text": "पहले विश्व युद्ध से पहले, एक जर्मन कॉफ़ी किसान इसे Guatemala ले गया।", "shot": {"photo": "p_8217944.jpg"}, "fact": "→ Guatemala", "src": "Wikipedia · USAID"},
+{"text": "और आज Guatemala दुनिया में सबसे ज़्यादा इलायची बाहर बेचता है।", "shot": {"photo": "p_6086300.jpg"}, "fact": "No. 1 exporter", "src": "CBI (EU) · Wikipedia"},
+{"text": "पर ख़ुशबू वाली चाय में इलायची कूटने का मज़ा, वो तो हमारा ही है।", "shot": {"photo": "p_37716134.jpg"}},
+{"text": "आप चाय में इलायची डालते हो? Comment करो।", "shot": {"photo": "p_10487768.jpg"}, "endcard": true, "question": "आप चाय में इलायची डालते हो?", "sub2": "Comment करो 👇", "cta": "FOLLOW · Comment करो ▶"}
+]
+}
